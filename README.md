@@ -1,4 +1,4 @@
-# Proposal & Esign Proposals - Automations.app
+# Proposal & eSign Proposals - Automations.app
 
 ![Proposal and e-signature skills cover](assets/cover.png)
 
