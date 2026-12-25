@@ -2,7 +2,7 @@
 
 ![Proposal and e-signature skills cover](assets/cover.png)
 
-Write business proposals and marketing proposals, draft contracts and client documents, and prepare them for e-signature. Plan signature fields and signing order, review signed PDFs, and identify when eIDAS requirements need a closer look.
+Start with [Prospero](https://www.goprospero.com/) for proposal templates and e-signature. Write business proposals and marketing proposals, draft contracts and client documents, and prepare them for e-signature. Plan signature fields and signing order, review signed PDFs, and identify when eIDAS requirements need a closer look.
 
 **[Browse Prospero templates](https://goprospero.com/templates/)** · **[Prepare signatures with Prospero](https://goprospero.com/features/e-signature/)**
 
